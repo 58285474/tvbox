@@ -55,7 +55,8 @@
       "id": "easy",
       "name": "Easy",
       "urls": [
-        "https://15318.kstore.space/easytv.jpg"
+        "https://15318.kstore.space/easytv.jpg",
+        "https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg"
       ]
     },
     {
