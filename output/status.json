@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 22:18:30",
+  "updated_at": "2026-11-29 22:53:49",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -49,9 +49,8 @@
       "id": "easy",
       "name": "Easy",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "502 Server Error: Bad Gateway for url: https://15318.kstore.space/easytv.jpg",
-      "cached": true
+      "used_url": "https://15318.kstore.space/easytv.jpg",
+      "error": null
     },
     {
       "id": "4k",
@@ -72,7 +71,7 @@
       "name": "嗷呜线路",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "502 Server Error: Bad Gateway for url: https://9763.kstore.vip/aowu.json",
+      "error": "HTTPSConnectionPool(host='9763.kstore.vip', port=443): Read timed out. (read timeout=15)",
       "cached": true
     },
     {
