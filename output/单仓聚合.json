@@ -5860,7 +5860,7 @@
     },
     {
       "key": "easy_本地",
-      "name": "本机影库 | 12.02-2",
+      "name": "本机影库 | 12.04",
       "type": 3,
       "api": "csp_LocalFile"
     },
@@ -5991,24 +5991,6 @@
           "https://tv.yydsys.top",
           "https://tv.yydsys.cc",
           "https://tv.214521.xyz"
-        ]
-      },
-      "timeout": 60
-    },
-    {
-      "key": "八零",
-      "name": "八零后 | 4K",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://woog.nxog.eu.org",
-          "https://ogkk.nxog.eu.org",
-          "https://woog.430520.xyz"
         ]
       },
       "timeout": 60
@@ -6211,16 +6193,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
-    },
-    {
-      "key": "快映fox",
-      "name": "疾映 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppFox",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
     },
     {
       "key": "一起看影视",
@@ -6452,19 +6424,6 @@
         "url": "https://www.douy32mf.top",
         "dataKey": "1234567887654321",
         "dataIv": "1234567887654321"
-      }
-    },
-    {
-      "key": "王子",
-      "name": "储君 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "url": "https://app.95112475.xyz",
-        "dataKey": "5a9w6x58dsq6z3a6",
-        "dataIv": "5a9w6x58dsq6z3a6"
       }
     },
     {
@@ -6820,22 +6779,16 @@
       }
     },
     {
-      "key": "咕咕动漫",
-      "name": "斑鸠 | 动漫",
-      "type": 3,
-      "searchable": 1,
-      "api": "csp_AppGet",
-      "ext": {
-        "url": "https://www.gugu3.com",
-        "dataKey": "nKfZ8KX6JTNWRzTD",
-        "dataIv": "nKfZ8KX6JTNWRzTD"
-      }
-    },
-    {
       "key": "赏月动漫",
       "name": "望月 | 动漫",
       "type": 3,
       "api": "csp_AnimeTsukimi"
+    },
+    {
+      "key": "稀饭动漫",
+      "name": "米粥 | 动漫",
+      "type": 3,
+      "api": "csp_AnimeXifan"
     },
     {
       "key": "巴士动漫",
@@ -7146,19 +7099,6 @@
       "changeable": 0,
       "style": {
         "type": "list"
-      }
-    },
-    {
-      "key": "童趣",
-      "name": "童趣 | 知识",
-      "type": 3,
-      "api": "csp_TongQu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
       }
     },
     {
@@ -9652,7 +9592,7 @@
       "quickSearch": 0
     },
     {
-      "key": "hezimi_童趣",
+      "key": "童趣",
       "name": "📚童趣｜教育",
       "type": 3,
       "api": "csp_TongQu",
@@ -11351,7 +11291,7 @@
       "filterable": 0
     },
     {
-      "key": "qist_快映fox",
+      "key": "快映fox",
       "name": "快映 • APP",
       "type": 3,
       "api": "csp_AppFox",
@@ -11578,7 +11518,7 @@
       }
     },
     {
-      "key": "qist_王子",
+      "key": "王子",
       "name": "王子 • APP",
       "type": 3,
       "api": "csp_AppGet",
@@ -12110,7 +12050,7 @@
       "api": "csp_AnimeTsukimi"
     },
     {
-      "key": "稀饭动漫",
+      "key": "qist_稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
       "api": "csp_AnimeXifan"
@@ -15636,7 +15576,7 @@
       }
     },
     {
-      "key": "dongli_咕咕动漫",
+      "key": "咕咕动漫",
       "name": "🌸｜咕咕｜动漫",
       "type": 3,
       "searchable": 1,
