@@ -1,5 +1,5 @@
 {
-  "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261204/6Hv5/0X0/easy12.04-1.png;md5;7fe13e6e31e889c885651c7b4327fc89",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261207/B8TO/0X0/easy12.07.png;md5;71e481c39571b5d6ffa5b913a502e120",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic2.ziyuan.wang/user/Easy/2026/11/easy1_856a9fd04a026.png",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -26,7 +26,7 @@
     },
     {
       "key": "本地",
-      "name": "本机影库 | 12.04-1",
+      "name": "本机影库 | 12.07",
       "type": 3,
       "api": "csp_LocalFile"
     },
@@ -237,7 +237,13 @@
       "api": "csp_Libvio",
       "searchable": 1,
       "quickSearch": 1,
-      "ext": "https://www.libvio.to",
+      "ext": {
+        "site": [
+          "https://libvio.host",
+          "https://www.libvio.to",
+          "https://libviobd.com"
+        ]
+      },
       "timeout": 60
     },
     {
@@ -258,7 +264,7 @@
       "quickSearch": 1,
       "ext": {
         "site": [
-          "https://4kzn.cc"
+          "https://4kzn.com"
         ]
       },
       "timeout": 60
@@ -352,15 +358,6 @@
       }
     },
     {
-      "key": "未来影视",
-      "name": "来日 | 免扫4K",
-      "type": 3,
-      "api": "csp_AppWL",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "一起看影视",
       "name": "共赏 | 免扫4K",
       "type": 3,
@@ -368,15 +365,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
-    },
-    {
-      "key": "咕噜",
-      "name": "轱辘 | 免扫4K",
-      "type": 3,
-      "api": "csp_Gulu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "极影",
@@ -496,7 +484,7 @@
         "host": "",
         "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
         "version": "3.0.0.7",
-        "decrypt": "0"
+        "decrypt": "1"
       }
     },
     {
@@ -517,7 +505,7 @@
         "host": "",
         "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
         "version": "1.0.0.3",
-        "decrypt": "0"
+        "decrypt": "1"
       }
     },
     {
@@ -647,7 +635,7 @@
       "filterable": 1,
       "ext": {
         "site": [
-          "https://dodotv25.com"
+          "https://dodotv26.com"
         ]
       },
       "timeout": 60
