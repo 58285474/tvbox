@@ -5852,7 +5852,7 @@
     },
     {
       "key": "easy_本地",
-      "name": "本机影库 | 12.07-1",
+      "name": "本机影库 | 12.09",
       "type": 3,
       "api": "csp_LocalFile"
     },
@@ -12053,7 +12053,6 @@
       "type": 3,
       "ext": {
         "site": [
-          "https://www.whhyn.com",
           "https://www.zxfmj.com"
         ]
       }
@@ -12393,19 +12392,6 @@
       }
     },
     {
-      "key": "qist_童趣",
-      "name": "童趣 • 儿童",
-      "type": 3,
-      "api": "csp_TongQu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
-      }
-    },
-    {
       "key": "qist_兔小贝",
       "name": "兔小贝 • 儿童",
       "type": 3,
@@ -12621,6 +12607,23 @@
       "filterable": 1,
       "changeable": 1,
       "playerType": 2
+    },
+    {
+      "key": "xkyk_4k_pan",
+      "name": "影视 • 星光4K[直连]",
+      "type": 1,
+      "api": "https://xkykmovie.com/api/maccms",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "动漫",
+        "综艺",
+        "纪录片"
+      ]
     },
     {
       "key": "qist_天涯采集",
@@ -13997,7 +14000,6 @@
       "type": 3,
       "ext": {
         "site": [
-          "https://www.whhyn.com",
           "https://www.zxfmj.com"
         ]
       }
@@ -14334,19 +14336,6 @@
       "changeable": 0,
       "style": {
         "type": "list"
-      }
-    },
-    {
-      "key": "qist-xiaosa_童趣",
-      "name": "童趣 • 儿童",
-      "type": 3,
-      "api": "csp_TongQu",
-      "searchable": 1,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.618
       }
     },
     {
@@ -34335,6 +34324,14 @@
       "name": "Easy央广",
       "type": 0,
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/api/tv.png",
+      "timeout": 10,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "name": "央广",
+      "type": 0,
+      "url": "http://129.204.52.87:1800",
       "timeout": 10,
       "changeable": 1,
       "playerType": 2
