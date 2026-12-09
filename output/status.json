@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 19:16:49",
+  "updated_at": "2026-12-10 01:16:51",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -91,9 +91,8 @@
       "id": "xiaohe",
       "name": "🙀小何线路",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "429 Client Error: Too Many Requests for url: https://jihulab.com/z-blog/xh2/-/raw/main/t.json",
-      "cached": true
+      "used_url": "https://jihulab.com/z-blog/xh2/-/raw/main/t.json",
+      "error": null
     },
     {
       "id": "qist",
@@ -120,8 +119,9 @@
       "id": "fish",
       "name": "无名",
       "ok": true,
-      "used_url": "https://6800.kstore.vip/fish.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "401 Client Error:  for url: https://6800.kstore.vip/fish.json",
+      "cached": true
     },
     {
       "id": "noimank",
