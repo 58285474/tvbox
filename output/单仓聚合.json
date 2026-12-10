@@ -11255,81 +11255,6 @@
       "genre": "shortdrama"
     },
     {
-      "key": "虎牙直播",
-      "name": "虎牙 • 直播",
-      "type": 3,
-      "api": "./py/虎牙直播.py",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
-      "key": "斗鱼直播",
-      "name": "斗鱼 • 直播",
-      "type": 3,
-      "api": "./py/斗鱼直播.py",
-      "playerType": 2,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
-      "key": "哔哩直播",
-      "name": "哔哩 • 直播",
-      "type": 3,
-      "api": "./py/哔哩直播.py",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
-      "key": "抖音直播",
-      "name": "抖音 • 直播",
-      "type": 3,
-      "api": "./py/抖音直播.py",
-      "playerType": 2,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
-      "key": "快手直播",
-      "name": "快手 • 直播",
-      "type": 3,
-      "api": "./py/快手直播.py",
-      "playerType": 2,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
       "key": "jsdb",
       "name": "金陵 • 影视",
       "type": 3,
@@ -11872,6 +11797,20 @@
       "timeout": 60
     },
     {
+      "key": "泡沫",
+      "name": "泡沫 • 4K",
+      "type": 3,
+      "api": "csp_Pomo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://pomo.mom"
+        ]
+      },
+      "timeout": 60
+    },
+    {
       "key": "qist_爱盼",
       "name": "爱盼 • 4K",
       "type": 3,
@@ -12029,13 +11968,6 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-    },
-    {
-      "key": "qist_骚火影视",
-      "name": "骚火 • 影视",
-      "type": 3,
-      "api": "csp_SaoHuo",
-      "ext": "https://shdy5.us"
     },
     {
       "key": "qist_爱看机器人",
@@ -13177,13 +13109,6 @@
       "api": "csp_LocalFile"
     },
     {
-      "key": "qist-xiaosa_预告",
-      "name": "新片 • 预告",
-      "type": 3,
-      "api": "csp_YGP",
-      "searchable": 0
-    },
-    {
       "key": "qist-xiaosa_热播影视",
       "name": "热播 • APP",
       "type": 3,
@@ -13722,6 +13647,20 @@
       "timeout": 60
     },
     {
+      "key": "qist-xiaosa_泡沫",
+      "name": "泡沫 • 4K",
+      "type": 3,
+      "api": "csp_Pomo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://pomo.mom"
+        ]
+      },
+      "timeout": 60
+    },
+    {
       "key": "qist-xiaosa_爱盼",
       "name": "爱盼 • 4K",
       "type": 3,
@@ -13879,13 +13818,6 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-    },
-    {
-      "key": "qist-xiaosa_骚火影视",
-      "name": "骚火 • 影视",
-      "type": 3,
-      "api": "csp_SaoHuo",
-      "ext": "https://shdy5.us"
     },
     {
       "key": "qist-xiaosa_爱看机器人",
@@ -33010,7 +32942,7 @@
       "api": "https://gitee.com/fuleishu/fulei/raw/master/json/网络直播.py"
     },
     {
-      "key": "tvyuan_哔哩直播",
+      "key": "哔哩直播",
       "name": "[5340ms|2] 哔哩｜直播合集",
       "type": 3,
       "api": "https://gitee.com/fuleishu/fulei/raw/master/json/哔哩直播.py"

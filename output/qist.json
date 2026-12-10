@@ -1,5 +1,5 @@
 {
-  "spider": "./jar/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
+  "spider": "./jar/spider.jar;md5;1972f82698e0c02cbbdeeb7081c4a2f4",
   "lives": [
     {
       "name": "migu",
@@ -175,81 +175,6 @@
       "type": 3,
       "api": "./py/红果短剧.py",
       "genre": "shortdrama"
-    },
-    {
-      "key": "虎牙直播",
-      "name": "虎牙 • 直播",
-      "type": 3,
-      "api": "./py/虎牙直播.py",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
-      "key": "斗鱼直播",
-      "name": "斗鱼 • 直播",
-      "type": 3,
-      "api": "./py/斗鱼直播.py",
-      "playerType": 2,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
-      "key": "哔哩直播",
-      "name": "哔哩 • 直播",
-      "type": 3,
-      "api": "./py/哔哩直播.py",
-      "playerType": 2,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
-      "key": "抖音直播",
-      "name": "抖音 • 直播",
-      "type": 3,
-      "api": "./py/抖音直播.py",
-      "playerType": 2,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
-    },
-    {
-      "key": "快手直播",
-      "name": "快手 • 直播",
-      "type": 3,
-      "api": "./py/快手直播.py",
-      "playerType": 2,
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.755
-      }
     },
     {
       "key": "jsdb",
@@ -794,6 +719,20 @@
       "timeout": 60
     },
     {
+      "key": "泡沫",
+      "name": "泡沫 • 4K",
+      "type": 3,
+      "api": "csp_Pomo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://pomo.mom"
+        ]
+      },
+      "timeout": 60
+    },
+    {
       "key": "爱盼",
       "name": "爱盼 • 4K",
       "type": 3,
@@ -951,13 +890,6 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-    },
-    {
-      "key": "骚火影视",
-      "name": "骚火 • 影视",
-      "type": 3,
-      "api": "csp_SaoHuo",
-      "ext": "https://shdy5.us"
     },
     {
       "key": "爱看机器人",
