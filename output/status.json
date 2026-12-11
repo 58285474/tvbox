@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 20:04:48",
+  "updated_at": "2026-12-12 01:16:51",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -134,9 +134,8 @@
       "id": "fongmi",
       "name": "FongMi专版",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "HTTPSConnectionPool(host='www.252035.xyz', port=443): Read timed out. (read timeout=15)",
-      "cached": true
+      "used_url": "https://www.252035.xyz/z/FongMi.json",
+      "error": null
     },
     {
       "id": "tvyuan",
