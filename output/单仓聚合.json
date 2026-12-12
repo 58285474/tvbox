@@ -1123,7 +1123,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261208】🐮",
+      "name": "🐮【更新日期:20261212】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -11965,7 +11965,20 @@
       "key": "qist_瓜子影视",
       "name": "瓜子 • 影视",
       "type": 3,
-      "api": "csp_Gz360"
+      "api": "csp_Gz360",
+      "ext": {
+        "site": [
+          "https://sdapi.wjwyms.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://apinew.qksov.com",
+          "https://apinew.qwepe.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
+        ]
+      }
     },
     {
       "key": "qist_厂长影视",
@@ -13795,7 +13808,20 @@
       "key": "qist-xiaosa_瓜子影视",
       "name": "瓜子 • 影视",
       "type": 3,
-      "api": "csp_Gz360"
+      "api": "csp_Gz360",
+      "ext": {
+        "site": [
+          "https://sdapi.wjwyms.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://apinew.qksov.com",
+          "https://apinew.qwepe.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
+        ]
+      }
     },
     {
       "key": "qist-xiaosa_厂长影视",
