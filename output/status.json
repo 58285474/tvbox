@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 13:16:55",
+  "updated_at": "2026-12-13 19:17:42",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -120,7 +120,7 @@
       "name": "无名",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "401 Client Error:  for url: https://6800.kstore.vip/fish.json",
+      "error": "HTTPSConnectionPool(host='6800.kstore.vip', port=443): Read timed out. (read timeout=15)",
       "cached": true
     },
     {
