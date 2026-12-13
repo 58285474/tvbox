@@ -13,7 +13,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-13 19:17:42（北京时间） · 成功 **20/20** 个源
+> 🔄 最近更新：2026-12-14 01:16:53（北京时间） · 成功 **20/20** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -33,7 +33,7 @@
 | QIST自用 | ✅ 成功 | `https://raw.githubusercontent.com/qist/tvbox/master/jsm.json` |
 | QIST潇洒 | ✅ 成功 | `https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json` |
 | 东篱线路 | ✅ 成功 | `https://raw.githubusercontent.com/chitue/dongliTV/main/api.json` |
-| 无名 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
+| 无名 | ✅ 成功 | `https://6800.kstore.vip/fish.json` |
 | noimank | ✅ 成功 | `https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json` |
 | FongMi专版 | ✅ 成功 | `https://www.252035.xyz/z/FongMi.json` |
 | 备用·tvyuan全量 | ✅ 成功 | `https://tv.cc0cd.cc.cd/` |

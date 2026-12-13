@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 19:17:42",
+  "updated_at": "2026-12-14 01:16:53",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -119,9 +119,8 @@
       "id": "fish",
       "name": "无名",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "HTTPSConnectionPool(host='6800.kstore.vip', port=443): Read timed out. (read timeout=15)",
-      "cached": true
+      "used_url": "https://6800.kstore.vip/fish.json",
+      "error": null
     },
     {
       "id": "noimank",
