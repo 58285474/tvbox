@@ -665,6 +665,7 @@
       "key": "PanMarket",
       "name": "🐼┃网盘┃应用",
       "type": 3,
+      "timeout": 30,
       "api": "csp_PanMarket",
       "searchable": 0,
       "style": {
@@ -721,8 +722,6 @@
       "ext": {
         "site_urls": [
           "http://sd.sduc.live/",
-          "http://go.sduc.live/",
-          "http://sd.sduc.store/",
           "http://go.sduc.store/"
         ],
         "threadinfo": {
@@ -869,10 +868,11 @@
       "filterable": 1
     },
     {
-      "key": "csp_Tvyb",
-      "name": "🌤︎️┃云播┃影视",
+      "key": "csp_Jpys",
+      "name": "🥇️┃金牌┃影视",
       "type": 3,
-      "api": "csp_Tvyb"
+      "api": "csp_Jpys",
+      "ext": "https://m.vv3nwjk.com"
     },
     {
       "key": "白天鹅",
@@ -881,11 +881,10 @@
       "api": "csp_AppTe"
     },
     {
-      "key": "csp_Jpys",
-      "name": "🥇️┃金牌┃影视",
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
       "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://m.vv3nwjk.com"
+      "api": "csp_Tvyb"
     },
     {
       "key": "feimao_荐片",
