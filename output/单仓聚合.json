@@ -5883,7 +5883,7 @@
     },
     {
       "key": "жң¬ең°",
-      "name": "жң¬жңәеҪұеә“ | 12.14",
+      "name": "жң¬жңәеҪұеә“ | 12.16",
       "type": 3,
       "api": "csp_LocalFile"
     },
@@ -8586,7 +8586,7 @@
       "ext": "http://xhztv.top/xhz/sub/高中课堂.json"
     },
     {
-      "name": "🔥┃豆瓣┃主线：http://嗷呜.cc/tv",
+      "name": "🔥┃豆瓣┃主线：http://嗷呜cc/tv",
       "key": "aowu_Douban",
       "type": 3,
       "api": "csp_DoubanAmns",
@@ -9030,6 +9030,16 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "DjHggg",
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃欢喜┃短剧",
+      "key": "XfdjAmns",
+      "type": 3,
+      "api": "csp_XfdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
       "genre": "shortdrama"
     },
     {
