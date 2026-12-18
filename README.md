@@ -13,7 +13,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-18 19:16:43（北京时间） · 成功 **20/20** 个源
+> 🔄 最近更新：2026-12-18 19:22:59（北京时间） · 成功 **20/20** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -29,7 +29,7 @@
 | 嗷呜线路 | ✅ 成功 | `https://9763.kstore.vip/aowu.json` |
 | 🚀盒子迷 | ✅ 成功 | `https://盒子迷.top/禁止贩卖` |
 | 🚀dxawi线路 | ✅ 成功 | `http://dxawi.github.io/0/0.json` |
-| 🙀小何线路 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
+| 🙀小何线路 | ✅ 成功 | `https://jihulab.com/z-blog/xh2/-/raw/main/t.json` |
 | QIST自用 | ✅ 成功 | `https://raw.githubusercontent.com/qist/tvbox/master/jsm.json` |
 | QIST潇洒 | ✅ 成功 | `https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json` |
 | 东篱线路 | ✅ 成功 | `https://raw.githubusercontent.com/chitue/dongliTV/main/api.json` |
