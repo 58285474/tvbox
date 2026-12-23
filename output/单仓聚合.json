@@ -5876,7 +5876,7 @@
     },
     {
       "key": "easy_本地",
-      "name": "本机影库 | 12.22",
+      "name": "本机影库 | 12.23",
       "type": 3,
       "api": "csp_LocalFile"
     },
@@ -6389,9 +6389,9 @@
       "searchable": 1,
       "changeable": 1,
       "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "hagYExMdMkeWfemK",
-        "dataIv": "hagYExMdMkeWfemK",
+        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
+        "dataKey": "URTv126FWgep6QQy",
+        "dataIv": "URTv126FWgep6QQy",
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       }
@@ -6982,18 +6982,6 @@
       "name": "翔球 | 体育",
       "type": 3,
       "api": "csp_SportsFeiqiu",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list"
-      }
-    },
-    {
-      "key": "瓜子体育",
-      "name": "葵花籽 | 体育",
-      "type": 3,
-      "api": "csp_SportsGuazi",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -12304,7 +12292,7 @@
       }
     },
     {
-      "key": "qist_瓜子体育",
+      "key": "瓜子体育",
       "name": "瓜子 • 体育",
       "type": 3,
       "api": "csp_SportsGuazi",
