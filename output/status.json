@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 13:16:43",
+  "updated_at": "2026-12-24 19:16:46",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -84,8 +84,9 @@
       "id": "dxawi",
       "name": "🚀dxawi线路",
       "ok": true,
-      "used_url": "http://dxawi.github.io/0/0.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "404 Client Error: Not Found for url: http://dxawi.github.io/0/0.json",
+      "cached": true
     },
     {
       "id": "xiaohe",
