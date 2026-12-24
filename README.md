@@ -13,7 +13,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-25 06:01:05（北京时间） · 成功 **20/20** 个源
+> 🔄 最近更新：2026-12-25 07:16:47（北京时间） · 成功 **20/20** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -30,9 +30,9 @@
 | 🚀盒子迷 | ✅ 成功 | `https://盒子迷.top/禁止贩卖` |
 | 🚀dxawi线路 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
 | 🙀小何线路 | ✅ 成功 | `https://jihulab.com/z-blog/xh2/-/raw/main/t.json` |
-| QIST自用 | ✅ 成功 | `https://raw.githubusercontent.com/qist/tvbox/master/jsm.json` |
-| QIST潇洒 | ✅ 成功 | `https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json` |
-| 东篱线路 | ✅ 成功 | `https://raw.githubusercontent.com/chitue/dongliTV/main/api.json` |
+| QIST自用 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
+| QIST潇洒 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
+| 东篱线路 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
 | 无名 | ✅ 成功 | `https://6800.kstore.vip/fish.json` |
 | noimank | ✅ 成功 | `https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json` |
 | FongMi专版 | ✅ 成功 | `https://www.252035.xyz/z/FongMi.json` |
