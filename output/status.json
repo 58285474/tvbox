@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:16:47",
+  "updated_at": "2026-12-25 11:11:09",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -99,25 +99,22 @@
       "id": "qist",
       "name": "QIST自用",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
-      "cached": true
+      "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "error": null
     },
     {
       "id": "qist-xiaosa",
       "name": "QIST潇洒",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
-      "cached": true
+      "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
+      "error": null
     },
     {
       "id": "dongli",
       "name": "东篱线路",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
-      "cached": true
+      "used_url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+      "error": null
     },
     {
       "id": "fish",
