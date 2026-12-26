@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 01:17:59",
+  "updated_at": "2026-12-27 04:58:06",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -78,7 +78,7 @@
       "name": "🚀盒子迷",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7ff3af333510>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))",
+      "error": "HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7fe902b4b410>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))",
       "cached": true
     },
     {
@@ -107,15 +107,17 @@
       "id": "qist-xiaosa",
       "name": "QIST潇洒",
       "ok": true,
-      "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
+      "cached": true
     },
     {
       "id": "dongli",
       "name": "东篱线路",
       "ok": true,
-      "used_url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+      "cached": true
     },
     {
       "id": "fish",
