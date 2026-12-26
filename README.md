@@ -13,7 +13,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-27 04:58:06（北京时间） · 成功 **20/20** 个源
+> 🔄 最近更新：2026-12-27 07:17:24（北京时间） · 成功 **20/20** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -23,7 +23,7 @@
 | 老刘备 | ✅ 成功 | `https://raw.liucn.cc/box/m.json` |
 | 小马 | ✅ 成功 | `https://szyyds.cn/tv/x.json` |
 | 讴歌 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
-| Easy | ✅ 成功 | `https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/easytv.jpg` |
+| Easy | ✅ 成功 | `https://15318.kstore.space/easytv.jpg` |
 | 4K小盒子 | ✅ 成功 | `http://xhztv.top/4k.json` |
 | 小盒子单仓 | ✅ 成功 | `http://xhztv.top/xhz` |
 | 嗷呜线路 | ✅ 成功 | `https://9763.kstore.vip/aowu.json` |
@@ -31,8 +31,8 @@
 | 🚀dxawi线路 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
 | 🙀小何线路 | ✅ 成功 | `https://jihulab.com/z-blog/xh2/-/raw/main/t.json` |
 | QIST自用 | ✅ 成功 | `https://raw.githubusercontent.com/qist/tvbox/master/jsm.json` |
-| QIST潇洒 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
-| 东篱线路 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
+| QIST潇洒 | ✅ 成功 | `https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json` |
+| 东篱线路 | ✅ 成功 | `https://raw.githubusercontent.com/chitue/dongliTV/main/api.json` |
 | 无名 | ✅ 成功 | `https://6800.kstore.vip/fish.json` |
 | noimank | ✅ 成功 | `https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json` |
 | FongMi专版 | ✅ 成功 | `https://www.252035.xyz/z/FongMi.json` |
