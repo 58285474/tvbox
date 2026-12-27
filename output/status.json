@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 10:37:51",
+  "updated_at": "2026-12-27 13:16:46",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -77,9 +77,8 @@
       "id": "hezimi",
       "name": "🚀盒子迷",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "HTTPSConnectionPool(host='xn--i8sz35d1yr.top', port=443): Max retries exceeded with url: /%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96 (Caused by ConnectTimeoutError(<HTTPSConnection(host='xn--i8sz35d1yr.top', port=443) at 0x7f6b4325f710>, 'Connection to xn--i8sz35d1yr.top timed out. (connect timeout=15)'))",
-      "cached": true
+      "used_url": "https://盒子迷.top/禁止贩卖",
+      "error": null
     },
     {
       "id": "dxawi",
