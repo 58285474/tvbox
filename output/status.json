@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 01:17:40",
+  "updated_at": "2027-01-01 06:42:28",
   "repo": "58285474/tvbox",
   "sources": [
     {
@@ -135,7 +135,7 @@
       "name": "FongMi专版",
       "ok": true,
       "used_url": "(缓存)",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "error": "HTTPSConnectionPool(host='www.252035.xyz', port=443): Max retries exceeded with url: /z/FongMi.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.252035.xyz', port=443) at 0x7ff4304d8f10>, 'Connection to www.252035.xyz timed out. (connect timeout=15)'))",
       "cached": true
     },
     {
