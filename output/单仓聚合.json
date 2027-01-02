@@ -5884,7 +5884,7 @@
     },
     {
       "key": "easy_本地",
-      "name": "本机影库 | 01.01",
+      "name": "本机影库 | 01.02",
       "type": 3,
       "api": "csp_LocalFile"
     },
